@@ -1,0 +1,405 @@
+/* 1201px to 1366px */
+
+a:hover{}
+
+	::selection{}
+
+	.carousel-control-next-icon, .carousel-control-prev-icon{}
+
+	.carousel-indicators [data-bs-target]{}
+
+	/*common blocks*/
+
+	header{}
+
+	header>#tb_br{}
+
+	header>#tb_br>#tb_cont{}
+
+	header>#tb_br>#tb_cont>a{}
+
+	header>#tb_br>#tb_cont>a:hover{}
+
+	header>#tb_br>#tb_cont>a>i{}
+
+	header>#tb_br>#tb_scl{}
+
+	header>#tb_br>#tb_scl>a{}
+
+	header>#tb_br>#tb_scl>a:hover{}
+
+	header>#tb_br>#tb_scl>a>i{}
+
+	header>#logo_rw{}
+
+	header>#logo_rw>#logo{
+}
+
+	header>#logo_rw>#logo>a{}
+
+	header>#logo_rw>#logo>a>img{}
+
+	header>#logo_rw>nav{
+}
+
+	header>#logo_rw>nav>button{}
+	
+	header>#logo_rw>nav>button>i{}
+	
+	header>#logo_rw>nav>div{}
+	
+	header>#logo_rw>nav>div>a{}
+
+	header>#logo_rw>nav>div>a:hover{}
+
+	header>#logo_rw>#mtdc{}
+
+	header>#logo_rw>#mtdc>img{}
+
+	footer{}
+
+	footer>ul{}
+
+	footer>ul>li{}
+
+	footer>ul>li:first-child{
+    margin-right: 5%;
+    width: 26%;
+}
+
+	footer>ul>li>a, footer>ul>li>p>a{}
+
+	footer>ul>li>a:hover, footer>ul>li>p>a:hover{}
+
+	footer>ul>li>a>img{}
+
+	footer>ul>li>h4{}
+
+	footer>ul>li:nth-child(2){
+    display: none;
+}
+
+	footer>ul>li:nth-child(2)>a{
+    font-size: 1em;
+}
+
+	footer>ul>li:nth-child(3){
+    margin-right: 2%;
+    width: 30%;
+}
+
+	footer>ul>li:nth-child(3)>p{}
+
+	footer>ul>li:nth-child(3)>p>a{}
+
+	footer>ul>li:nth-child(3)>p>a>i{}
+
+	footer>ul>li:nth-child(4){
+    width: 37%;
+}
+
+	footer>ul>li:nth-child(4)>iframe{}
+
+	/*page header*/
+
+	.pg_title{}
+
+	.pg_title>.brd_crumb{}
+
+	.pg_title>.brd_crumb>a{}
+
+	.pg_title>.brd_crumb>a:hover{}
+
+	.pg_title>.brd_crumb>a::after{}
+
+	.pg_title>.brd_crumb>p{}
+
+	.pg_title>h1{}
+
+	.pg_title>p.sm_dash{}
+
+	#nws_ltr{}
+
+	#nws_ltr>p:first-child{}
+
+	#nws_ltr>p:nth-of-type(2){}
+
+	#nws_ltr>form{}
+
+	#nws_ltr>form>input[type="text"]{}
+
+	#nws_ltr>form>input[type="text"]:focus-visible{}
+
+	#nws_ltr>form>input[type="submit"]{}
+
+	#nws_ltr>form>input[type="submit"]:hover{}
+
+	/*home page css*/
+
+	#home{}
+
+	#home>#hm_sli>.carousel{}
+
+	#home>#hm_sli>.carousel>.carousel-indicators{}
+
+	#home>#hm_sli>.carousel>.carousel-indicators>button{}
+
+	#home>#hm_sli>.carousel>.carousel-inner{}
+
+	#home>#hm_sli>.carousel>.carousel-inner>.carousel-item{}
+
+	#home>#hm_sli>.carousel>.carousel-inner>.carousel-item>img{}
+
+	#home>#hm_sli>.carousel>.carousel-control-next, #home>#hm_sli>.carousel>.carousel-control-prev{}
+
+	#home>#hm_sli>.carousel>.carousel-control-next:hover, #home>#hm_sli>.carousel>.carousel-control-prev:hover{}
+
+	#home>#hm_sli>.carousel>.carousel-control-next>span, #home>#hm_sli>.carousel>.carousel-control-prev>span{}
+
+	#home>#block1{}
+
+	#home>#block1>ul{}
+
+	#home>#block1>ul>li{}
+
+	#home>#block1>ul>li>span{}
+
+	#home>#block2{}
+
+	#home>#block2>h2{}
+
+	#home>#block2>ul{}
+
+	#home>#block2>ul>li{}
+
+	#home>#block2>ul>li>a{}
+
+	#home>#block2>ul>li:first-child>a{}
+
+	#home>#block2>ul>li:nth-child(2)>a{}
+
+	#home>#block2>ul>li:nth-child(3)>a{}
+
+	#home>#block2>ul>li:nth-child(4)>a{}
+
+	#home>#block2>a{}
+
+	#home>#block3{}
+
+	#home>#block3>p{}
+
+	#home>#block3>a{}
+
+
+	/*about page css*/
+
+	#about .pg_title{}
+
+	#about>#block1{}
+
+	#about>#block1>h2{}
+
+	#about>#block1>p{}
+
+	#about>#block1>p:first-of-type::first-letter{}
+
+	#about>#block1>img{}
+
+
+	/*activity page css*/
+
+	#activity{}
+
+	#activity .pg_title{}
+
+	#activity>#block1{
+    padding: 1% 3%;
+}
+
+	#activity>#block1>p{}
+
+	#activity>#block1>ul{}
+
+	#activity>#block1>ul>li{}
+
+	#activity>#block1>ul>li:nth-child(even)>div:first-child{}
+
+	#activity>#block1>ul>li:nth-child(even)>div:nth-child(2){}
+
+	#activity>#block1>ul>li:nth-child(odd)>div:first-child{}
+
+	#activity>#block1>ul>li:nth-child(odd)>div:nth-child(2){}
+
+	#activity>#block1>ul>li>div{}
+
+	#activity>#block1>ul>li>div>h3{
+    margin-bottom: .4em;
+}
+
+	#activity>#block1>ul>li>div>p{}
+
+	#activity>#block1>ul>li>img{}
+
+	#activity>#block1>ul>li .slide-text{}
+
+	/*contact page css*/
+
+	#contact .pg_title{}
+
+	#contact #block1{}
+
+	#contact #block1>ul{}
+
+
+	#contact #block1>ul>li{}
+
+	#contact #block1>ul>li>a{}
+
+	/*contact css*/
+
+	#contact{}
+
+	#contact>#block1{}
+
+	#contact>#block1>h2{}
+
+	#contact #block1>#block1_1{}
+
+	#contact #block1>#block1_1>#block1_1_1>h3, #contact #block1>#block1_1>#block1_1_2>h3, #contact #block1>#block1_1>#block1_1_3>h3{}
+
+	#contact #block1>#block1_1>#block1_1_1>p{}
+
+	#contact #block1>#block1_1>#block1_1_1>address{}
+
+	#contact #block1>#block1_1>#block1_1_1>address>pre{}
+
+	#contact #block1>#block1_1>#block1_1_2{}
+
+	#contact #block1>#block1_1>#block1_1_2>p>a, #contact #block1>#block1_1>#block1_1_3>p>a{}
+
+	#contact #block1>#block1_1>#block1_1_2>p>a>i{}
+
+	#contact #block1>#block1_1>#block1_1_3>p>a{}
+
+	#contact #block1>#block1_1>#block1_2>a:hover{}
+
+	#contact #block1>#block1_2{}
+
+	#contact #block1>#block1_2>iframe{}
+
+	#contact>#block2{}
+
+	#contact>#block2>h2{}
+
+	#contact>#block2>p{}
+
+	#contact>#block2>#block2_1{}
+
+	#contact>#block2>#block2_1>form{}
+
+	#contact>#block2>#block2_1>form>ul{}
+
+	#contact>#block2>#block2_1>form>ul>li{}
+
+	#contact>#block2>#block2_1>form>ul>li>input, #contact>#block2>#block2_1>form>ul>li>textarea{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type=text]{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[placeholder="Last Name"], #contact>#block2>#block2_1>form>ul>li>input[placeholder="End Date"]{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type="email"], #contact>#block2>#block2_1>form>ul>li>input[type="date"]{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type="date"]:nth-child(2){}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type="number"]{}
+
+	#contact>#block2>#block2_1>form>ul>li>textarea{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type=submit]{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type=submit]:hover{}
+
+	#contact>#block2>#block2_1>form>ul>li>input[type=submit]:focus{}
+
+
+
+	/* rooms css*/
+
+	#rooms{}
+
+	#rooms .pg_title{}
+
+	#rooms #block1>p{}
+
+	#rooms #block1>ul{}
+
+	#rooms #block1>ul>li{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:first-child{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:first-child .carousel-indicators{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:first-child>div:last-child{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:first-child .carousel-inner{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>h2{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>p:first-of-type{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>p:nth-of-type(2){}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>ul{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>ul>li{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>ul>li>i{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>div{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>div>a{}
+
+	#rooms #block1>ul>li:nth-child(odd)>div:last-child>div>a:hover{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:first-child{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:first-child .carousel-indicators{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:first-child>div:last-child{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:first-child .carousel-inner{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>h2{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>p:first-of-type{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>p:nth-of-type(2){}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>ul{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>ul>li{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>ul>li>i{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>div{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>div>a{}
+
+	#rooms #block1>ul>li:nth-child(even)>div:last-child>div>a:hover{}
+
+	/*  carousel */
+
+	#rooms .carousel-item {}
+
+	#rooms .carousel-item>img{}
+
+	#rooms .carousel-inner:before {}
+
+	#rooms .carousel-indicators{}
+
+	#rooms .carousel-indicators button {}
+	
