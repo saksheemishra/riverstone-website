@@ -103,7 +103,7 @@ mail($email_to, $email_subject, $email_message, $headers)
         <p>We have received your query & will be contacting you shortly to follow-up.<br />
            If you would like to speak to us immediately feel free to call us.</p>
         <div id="tel">
-            <p><a href="tel:+91-808-031-0000">+91 808-031-0000</a></p>
+            <p><a href="tel:+91-937-280-2557">+91 937-280-2557</a></p>
         </div>
         <h2 style="display: none;">FOLLOW US!</h2>
         <ul style="display: none;">

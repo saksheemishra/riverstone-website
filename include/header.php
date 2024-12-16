@@ -41,10 +41,10 @@
 			<!-- top social bar-->
 			<div id="tb_br">
 				<div id="tb_cont">
-					<a href="tel:+91-80803 10000"><i class="fa-solid fa-phone"></i> +91-808-031-0000</a>					
+					<a href="tel:+91-80803 10000"><i class="fa-solid fa-phone"></i> +91-937-280-2557</a>					
 				</div>
 				<div id="tb_scl">
-					<a href="mailto:contact@theriverstoneagrofarm.com"><i class="fa-solid fa-envelope"></i> contact@theriverstoneagrofarm.com</a>
+					<a href="mailto:reservations@madstays.com"><i class="fa-solid fa-envelope"></i> reservations@madstays.com</a>
 					<!--<a href="#"><i class="fa-brands fa-twitter"></i></a>
 					<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
 					<a href="#"><i class="fa-brands fa-instagram"></i></a>

@@ -19,8 +19,8 @@
 						<a href="https://wa.me/919372802557" target="_blank" style="display: none;">
 							<i class="fa-brands fa-whatsapp"></i>
 						</a>
-						<a href="tel:+91-80803 10000">+91 808-031-0000</a></p>
-					<p><a href="mailto:contact@theriverstoneagrofarm.com">contact@theriverstoneagrofarm.com</a></p>
+						<a href="tel:+91-80803 10000">+91 937-280-2557</a></p>
+					<p><a href="mailto:reservations@madstays.com">reservations@madstays.com</a></p>
 				</li>
 				<li>
 					<h4>Find Us</h4>
