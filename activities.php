@@ -1,8 +1,10 @@
 <?php
 	include_once 'include/doctype.php';
 ?>
-		<title>The Riverstone Agro Farms - Activities @ Riverstone</title>
-		
+		<title>Agro Tourism for Team Outing Places Near Mumbai | The Riverstone Agro Farm</title>
+		<meta name="description" content="Family Resort in Panvel – Have fun with activities like a farm tour, Dodhani Waterfall, campfire nights, nursery visits, and Dehrang Dam trips. Adventure awaits!">
+		<meta name="keywords" content="Farm Tour, Dodhani Waterfall, Campfire Night, Nursery Tour, Visiting Dehrang Dam, The Riverstone Agro Farm by Madstays">
+		<link rel="canonical" href="https://theriverstoneagrofarm.com/activities" />
 <?php
 	include_once 'include/header.php';
 ?>

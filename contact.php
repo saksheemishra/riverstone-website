@@ -1,7 +1,10 @@
 <?php
 	include_once 'include/doctype.php';
 ?>
-		<title>The Riverstone Agro Farms - Contact Us</title>
+		<title>Farmstay Near Mumbai Panvel | The Riverstone Agro Farm</title>
+		<meta name="description" content="To experience Farmstay Near Mumbai Panvel Contact Us – Have questions about your stay? Get in touch with The Riverstone Agro Farm in Panvel. We’re here to help!">
+		<meta name="keywords" content="Contact Us, Resort in Panvel, The Riverstone Agro Farm by Madstays, farmstay near mumbai, agro tourism near mumbai">
+		<link rel="canonical" href="https://theriverstoneagrofarm.com/contact" />
 		
 <?php
 	include_once 'include/header.php';

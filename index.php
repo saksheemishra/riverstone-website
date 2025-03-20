@@ -1,7 +1,10 @@
 <?php
 	include_once 'include/doctype.php';
 ?>
-		<title>The Riverstone Agro Farms</title>
+		<title>Best Family Resorts in Panvel | The Riverstone Agro Farm</title>
+		<meta name="description" content="Best Resort in Panvel – Escape to The Riverstone Agro Farm in New Panvel! A perfect getaway for families, friends, and nature lovers. Plan your visit today!">
+		<meta name="keywords" content="Riverstone Resort, Riverstone Agro Farm, Resort in Panvel, The Riverstone Agro Farm by Madstays">
+		<link rel="canonical" href="https://theriverstoneagrofarm.com/" />
 		
 <?php
 	include_once 'include/header.php';
