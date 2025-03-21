@@ -6,10 +6,23 @@
 		<meta name="keywords" content="Riverstone Resort, Riverstone Agro Farm, Resort in Panvel, The Riverstone Agro Farm by Madstays">
 		<link rel="canonical" href="https://theriverstoneagrofarm.com/" />
 		
+		<!-- Google Site Verification -->
+		<meta name="google-site-verification" content="blxiGxVT-_5P1DpSFI-X4Qj0HfH8XJ-JFldKs8KuC-E" />
+
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-TVNL6Q2C');</script>
+		<!-- End Google Tag Manager -->
 <?php
 	include_once 'include/header.php';
 ?>
-
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVNL6Q2C"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
 		<main id="home">
 			<div id="hm_sli">
 				<div class="carousel slide" id="hm_sli1" data-bs-ride="carousel">
