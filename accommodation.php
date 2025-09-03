@@ -346,12 +346,10 @@
 						</div>
 						<div>
 							<h2>Skyview Courtyard Bathtub Bliss</h2>
-							<p>The Riverstone Agro Farm offers unique accommodations, including the Skyview Courtyard Bathtub Bliss. 
-								This room features a private courtyard, offering an open-air bathing experience with a view. <br>
-								Guests can expect comfortable furnishings and amenities suitable for a relaxing stay. 
-								Located within the working farm, visitors have easy access to nature walks and agricultural activities. <br>
-								The Skyview Courtyard Bathtub Bliss aims to provide a tranquil retreat blending indoor comfort with outdoor enjoyment. <br><br>
-								Please note that due to the room's design, weather conditions may impact the outdoor bathing experience.</p>
+							<p>Step into pure bliss with our Skyview Courtyard Bathtub Bliss, where luxury meets nature. This thoughtfully designed room comes with a private courtyard and an open-air bathtub, offering you the rare joy of soaking under the sky while surrounded by nature’s beauty.<br>
+								Inside, you’ll find elegant furnishings and modern comforts that make relaxation effortless. Outside, the farm’s greenery invites you to explore scenic nature walks and experience authentic agricultural activities up close.<br>
+								Whether you’re unwinding in the bathtub under the stars or enjoying the cozy indoor comfort, the Skyview Courtyard Bathtub Bliss is crafted to give you a peaceful retreat with a perfect balance of luxury and nature.
+							</p>
 							<p>Facilities We Offer :-</p>
 							<ul>
 								<li><i class="fa-solid fa-bed"></i> Bed & Bath amenities</li>
